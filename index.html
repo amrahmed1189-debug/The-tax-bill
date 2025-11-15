@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تنويه بخصوص الفاتورة الضريبية</title>
+
+<style>
+  body {
+    font-family: 'Cairo', sans-serif;
+    background: #f0f0f0;
+    margin: 0;
+    padding: 30px 10px;
+    direction: rtl;
+  }
+
+  .print-btn {
+    display: inline-block;
+    background: #d8a74a;
+    color: #000;
+    padding: 12px 22px;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 auto 25px auto;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    border: none;
+    outline: none;
+    transition: 0.3s;
+    display: block;
+  }
+
+  .print-btn:hover {
+    background: #b98a34;
+  }
+
+  @media print {
+    .print-btn {
+      display: none;
+    }
+  }
+
+  .container {
+    max-width: 780px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 40px 45px;
+    box-shadow: 0px 6px 25px rgba(0,0,0,0.15);
+    line-height: 2.1;
+    font-size: 22px;
+  }
+
+  .title {
+    background: linear-gradient(to left, #000000, #3b3b3b);
+    color: #f7d488;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+  }
+
+  .gold-box {
+    background: #fff8e6;
+    border-right: 8px solid #d8a74a;
+    padding: 20px 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    font-size: 21px;
+    font-weight: 600;
+  }
+
+  .warning-box {
+    background: #ffecec;
+    border-right: 8px solid #d9534f;
+    padding: 20px 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    font-size: 21px;
+    font-weight: 600;
+  }
+
+  .footer {
+    margin-top: 35px;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: left;
+    color: #000;
+  }
+
+  .footer .brand {
+    margin-top: 8px;
+    color: #555;
+    font-size: 20px;
+    font-weight: 700;
+  }
+</style>
+
+</head>
+<body>
+
+<button class="print-btn" onclick="window.print()">🖨️ طباعة التعليمات</button>
+
+<div class="container">
+
+  <div class="title">تنويه هام بخصوص الفاتورة الضريبية</div>
+
+  <p><strong>الأخوة الأفاضل / مدراء الفروع</strong></p>
+  <p><strong>الأخوة الأفاضل / مشرفي المناطق</strong></p>
+  <p>تحية طيبة وبعد ،،،</p>
+
+  <div class="gold-box">
+    حرصاً منا على <strong>حفظ مستحقات فريق المبيعات بالفروع</strong>، ونظراً لورود أخطاء من بعض الفروع في بيانات الفاتورة الضريبية والتي يترتب عليها تأثير مباشر على البائع…  
+    <br><br>
+    نود التأكيد على ما يلي:  
+    <br>✔ الالتزام التام ابتداءً من الآن باستخدام <strong>النموذج المرفق</strong> لإرسال بيانات الفاتورة الضريبية.  
+    <br>✔ يتم تعبئة النموذج، ثم نسخه ووضعه في الإيميل قبل الإرسال.
+  </div>
+
+  <div class="warning-box">
+    السادة مشرفي المناطق…  
+    <br>
+    يرجى التكرم بدعم الإخوة مدراء الفروع في الالتزام بالآلية الصحيحة، 
+    وتوضيح الرؤية كاملة للمدراء الجدد، وذلك لورود أخطاء سابقة بقيم كبيرة 
+    كان لها أثر سلبي مباشر على البائع.
+  </div>
+
+  <div class="footer">
+    جزيل الشكر والتقدير
+    <div class="brand">الإدارة العامة – الماجد للعود</div>
+  </div>
+
+</div>
+
+</body>
+</html>
